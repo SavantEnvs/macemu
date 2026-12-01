@@ -1,0 +1,1 @@
+PRIVMSG bob :DCC SEND file.txt 167772687 1234 100

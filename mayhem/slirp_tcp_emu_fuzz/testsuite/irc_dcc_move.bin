@@ -1,0 +1,1 @@
+PRIVMSG bob :DCC MOVE file.txt 167772687 1234 100

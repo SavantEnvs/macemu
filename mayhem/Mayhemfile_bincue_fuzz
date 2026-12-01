@@ -1,0 +1,9 @@
+project: savantenvs/macemu
+target: bincue_fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bincue_fuzz/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bincue_fuzz @@
+    afl: true
+    timeout: 5

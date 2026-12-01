@@ -1,0 +1,9 @@
+project: savantenvs/macemu
+target: decoderom_fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decoderom_fuzz/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/decoderom_fuzz
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/macemu
+target: sparsebundle_fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sparsebundle_fuzz/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/sparsebundle_fuzz
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/macemu
+target: cxmon_disass_fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cxmon_disass_fuzz/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/cxmon_disass_fuzz
+    libfuzzer: true
+    timeout: 5

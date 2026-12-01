@@ -1,0 +1,15 @@
+# BasiliskII prefs
+disk /tmp/hd.dsk
+disk *ro.dsk
+cdrom /dev/cdrom
+extfs /
+screen win/640/480
+ramsize 8388608
+frameskip 6
+model 14
+cpu 4
+fpu true
+nocdrom false
+nosound true
+ether slirp
+redir tcp:8080:10.0.2.15:80
